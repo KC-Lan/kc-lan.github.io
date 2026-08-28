@@ -20,12 +20,17 @@
     <style>
         body {
             font-family: 'Noto Serif TC', serif, system-ui, -apple-system;
+            transition: font-size 0.2s ease-in-out;
         }
         .bg-warm-pattern {
             background-color: #faf8f5;
             background-image: radial-gradient(#e5e0d8 0.75px, transparent 0.75px);
             background-size: 16px 16px;
         }
+        /* 字級切換支援 */
+        html.font-normal { font-size: 16px; }
+        html.font-large { font-size: 18px; }
+        html.font-xlarge { font-size: 20px; }
     </style>
 </head>
 <body class="bg-warm-pattern text-stone-800 antialiased flex flex-col min-h-screen">
@@ -46,7 +51,7 @@
                 </div>
 
                 <!-- Desktop Navigation Links -->
-                <div class="hidden md:flex items-center space-x-8 text-base font-semibold">
+                <div class="hidden lg:flex items-center space-x-6 text-base font-semibold">
                     <a href="#about" class="hover:text-amber-300 transition-colors">關於妙光堂</a>
                     <a href="#services" class="hover:text-amber-300 transition-colors">服務項目</a>
                     <a href="#process" class="hover:text-amber-300 transition-colors">諮詢流程</a>
@@ -54,11 +59,20 @@
                     <a href="#contact" class="hover:text-amber-300 transition-colors">地點與聯絡</a>
                 </div>
 
-                <!-- CTA Button -->
-                <div class="flex items-center space-x-2">
-                    <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-lg text-base font-bold transition shadow-md flex items-center space-x-2">
+                <!-- 字體大小切換與 CTA Button -->
+                <div class="flex items-center space-x-3">
+                    <!-- 字級切換群組 -->
+                    <div class="flex items-center bg-stone-800/90 border border-stone-700 rounded-lg p-1 text-xs sm:text-sm font-bold text-stone-300 space-x-1" title="調整字體大小">
+                        <span class="hidden sm:inline-block text-xs text-amber-400/90 px-1 font-medium"><i class="fa-solid fa-font mr-1"></i>字體:</span>
+                        <button onclick="setFontSize('normal')" id="btn-font-normal" class="px-2 py-1 rounded hover:bg-stone-700 transition active:scale-95 font-btn bg-amber-700 text-amber-100">標準</button>
+                        <button onclick="setFontSize('large')" id="btn-font-large" class="px-2 py-1 rounded hover:bg-stone-700 transition active:scale-95 font-btn">大</button>
+                        <button onclick="setFontSize('xlarge')" id="btn-font-xlarge" class="px-2 py-1 rounded hover:bg-stone-700 transition active:scale-95 font-btn">特大</button>
+                    </div>
+
+                    <!-- CTA 預約按鈕 -->
+                    <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white px-3.5 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold transition shadow-md flex items-center space-x-1.5 whitespace-nowrap">
                         <i class="fa-solid fa-calendar-check"></i>
-                        <span>預約諮詢</span>
+                        <span>預約</span>
                     </a>
                 </div>
             </div>
@@ -404,6 +418,39 @@
     </footer>
 
     <script>
+        // 字級調整與記憶功能
+        function setFontSize(size) {
+            const html = document.documentElement;
+            html.classList.remove('font-normal', 'font-large', 'font-xlarge');
+            html.classList.add(`font-${size}`);
+
+            // 更新按鈕樣式
+            document.querySelectorAll('.font-btn').forEach(btn => {
+                btn.classList.remove('bg-amber-700', 'text-amber-100');
+                btn.classList.add('text-stone-300');
+            });
+            const activeBtn = document.getElementById(`btn-font-${size}`);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-amber-700', 'text-amber-100');
+                activeBtn.classList.remove('text-stone-300');
+            }
+
+            // 儲存偏好到 localStorage
+            try {
+                localStorage.setItem('mgt_font_size', size);
+            } catch (e) {}
+        }
+
+        // 初始化載入使用者設定的字級
+        (function initFontSize() {
+            try {
+                const savedSize = localStorage.getItem('mgt_font_size') || 'normal';
+                setFontSize(savedSize);
+            } catch (e) {
+                setFontSize('normal');
+            }
+        })();
+
         // FAQ Accordion Toggle Logic
         function toggleFaq(button) {
             const content = button.nextElementSibling;
