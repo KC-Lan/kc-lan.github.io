@@ -42,10 +42,11 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-end">
             <div class="flex items-center gap-3 sm:gap-5 text-sm font-medium">
                 <a href="#about" data-i18n="nav_about" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">About</a>
-                <a href="#research" data-i18n="nav_research" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Research</a>
+                <a href="#overview" data-i18n="nav_overview" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Overview</a>
+                <a href="#background" data-i18n="nav_background" class="hidden md:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Background</a>
                 <a href="#publications" data-i18n="nav_pub" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Publications</a>
                 <a href="#awards" data-i18n="nav_awards" class="hidden lg:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Awards</a>
-                <a href="#projects" data-i18n="nav_projects" class="hidden md:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Projects</a>
+                <a href="#projects" data-i18n="nav_projects" class="hidden xl:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Projects</a>
                 <a href="#scicomm" data-i18n="nav_scicomm" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">SciComm</a>
                 
                 <!-- 語系切換按鈕組 (EN / 繁中 / 日本語) -->
@@ -156,53 +157,53 @@
             </div>
         </section>
 
-        <!-- 研究方向與學術背景 -->
-        <section id="research" class="scroll-mt-24 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- 左側：研究核心簡介 (佔 2 欄) -->
-            <div class="md:col-span-2 bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
-                <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <i class="fas fa-flask text-teal-500"></i>
-                    <span data-i18n="sec_research_title">Research Focus</span>
-                </h2>
-                <p data-i18n="research_p1" class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-                    目前於京都大學 iPS 細胞研究所（CiRA）攻讀博士學位，研究聚焦於<strong>幹細胞生物學（Stem Cells）</strong>、<strong>再生醫學（Regenerative Medicine）</strong>與<strong>生物資訊學（Bioinformatics）</strong>的跨領域整合。
-            <!-- 右側：學術與組織經歷時間軸 (佔 1 欄) -->
-            <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
-                <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <i class="fas fa-briefcase text-teal-500"></i>
-                    <span data-i18n="sec_edu_title">Roles & Background</span>
-                </h2>
-                <div class="relative border-l-2 border-teal-500/30 pl-4 space-y-5 ml-1">
-                    <div class="relative">
-                        <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-teal-500"></span>
-                        <p data-i18n="edu_present" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Current</p>
-                        <h3 data-i18n="edu_res_role" class="text-sm font-bold text-slate-900 dark:text-white">Researcher (特定研究員)</h3>
-                        <p data-i18n="edu_res_inst" class="text-xs text-slate-500 dark:text-slate-400">Kyoto University (CiRA)</p>
-                    </div>
-                    <div class="relative">
-                        <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-teal-500"></span>
-                        <p data-i18n="edu_cofounder_tag" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Leadership</p>
-                        <h3 data-i18n="edu_cofounder_role" class="text-sm font-bold text-slate-900 dark:text-white">Co-founder</h3>
-                        <p data-i18n="edu_cofounder_inst" class="text-xs text-slate-500 dark:text-slate-400">Japan-Taiwan Biotech Association (JTBA)</p>
-                    </div>
-                    <div class="relative">
-                        <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-teal-400/70"></span>
-                        <p data-i18n="edu_doc_tag" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Doctoral Program</p>
-                        <h3 data-i18n="edu_doc_role" class="text-sm font-bold text-slate-900 dark:text-white">Doctoral Program in Medicine</h3>
-                        <p data-i18n="edu_doc_inst" class="text-xs text-slate-500 dark:text-slate-400">Kyoto University</p>
-                    </div>
-                    <div class="relative">
-                        <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                        <p data-i18n="edu_ms_tag" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Master's Degree</p>
-                        <h3 data-i18n="edu_ms_role" class="text-sm font-bold text-slate-900 dark:text-white">M.S., Institute of Molecular Medicine and Biochemical Engineering</h3>
-                        <p data-i18n="edu_ms_inst" class="text-xs text-slate-500 dark:text-slate-400">National Chiao Tung University</p>
-                    </div>
-                    <div class="relative">
-                        <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                        <p data-i18n="edu_bs_tag" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Bachelor's Degree</p>
-                        <h3 data-i18n="edu_bs_role" class="text-sm font-bold text-slate-900 dark:text-white">B.S., Department of Biological Science and Technology</h3>
-                        <p data-i18n="edu_bs_inst" class="text-xs text-slate-500 dark:text-slate-400">National Chiao Tung University</p>
-                    </div>
+        <!-- Part 1: 簡介與核心定位 (Overview) -->
+        <section id="overview" class="scroll-mt-24 bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+            <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                <i class="fas fa-user-astronaut text-teal-500"></i>
+                <span data-i18n="sec_overview_title">Overview</span>
+            </h2>
+            <p data-i18n="overview_p1" class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+                現任日本京都大學 iPS 細胞研究所（CiRA）特定研究員（Researcher），聚焦於<strong>幹細胞生物學（Stem Cells）</strong>、<strong>再生醫學（Regenerative Medicine）</strong>與<strong>生物資訊學（Bioinformatics）</strong>領域；同時身為日本台灣生技協會（JTBA）共同創辦人，致力於促進台日生技學術與產業交流。
+            </p>
+        </section>
+
+        <!-- Part 2: 現職與學經歷 (Roles & Background) -->
+        <section id="background" class="scroll-mt-24 bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+            <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                <i class="fas fa-briefcase text-teal-500"></i>
+                <span data-i18n="sec_edu_title">Roles & Background</span>
+            </h2>
+            <div class="relative border-l-2 border-teal-500/30 pl-5 space-y-6 ml-2">
+                <div class="relative">
+                    <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-teal-500 ring-4 ring-white dark:ring-slate-900"></span>
+                    <p data-i18n="edu_present" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Current</p>
+                    <h3 data-i18n="edu_res_role" class="text-base font-bold text-slate-900 dark:text-white mt-0.5">Researcher (特定研究員)</h3>
+                    <p data-i18n="edu_res_inst" class="text-sm text-slate-500 dark:text-slate-400">Kyoto University (CiRA)</p>
+                </div>
+                <div class="relative">
+                    <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-teal-500 ring-4 ring-white dark:ring-slate-900"></span>
+                    <p data-i18n="edu_cofounder_tag" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Community & Leadership</p>
+                    <h3 data-i18n="edu_cofounder_role" class="text-base font-bold text-slate-900 dark:text-white mt-0.5">Co-founder</h3>
+                    <p data-i18n="edu_cofounder_inst" class="text-sm text-slate-500 dark:text-slate-400">Japan-Taiwan Biotech Association (JTBA)</p>
+                </div>
+                <div class="relative">
+                    <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-teal-400/70 ring-4 ring-white dark:ring-slate-900"></span>
+                    <p data-i18n="edu_doc_tag" class="text-xs font-semibold text-teal-600 dark:text-teal-400">Doctoral Program</p>
+                    <h3 data-i18n="edu_doc_role" class="text-base font-bold text-slate-900 dark:text-white mt-0.5">Doctoral Program in Medicine</h3>
+                    <p data-i18n="edu_doc_inst" class="text-sm text-slate-500 dark:text-slate-400">Kyoto University</p>
+                </div>
+                <div class="relative">
+                    <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 ring-4 ring-white dark:ring-slate-900"></span>
+                    <p data-i18n="edu_ms_tag" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Master's Degree</p>
+                    <h3 data-i18n="edu_ms_role" class="text-base font-bold text-slate-900 dark:text-white mt-0.5">M.S., Institute of Molecular Medicine and Biochemical Engineering</h3>
+                    <p data-i18n="edu_ms_inst" class="text-sm text-slate-500 dark:text-slate-400">National Chiao Tung University</p>
+                </div>
+                <div class="relative">
+                    <span class="absolute -left-[25px] top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 ring-4 ring-white dark:ring-slate-900"></span>
+                    <p data-i18n="edu_bs_tag" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Bachelor's Degree</p>
+                    <h3 data-i18n="edu_bs_role" class="text-base font-bold text-slate-900 dark:text-white mt-0.5">B.S., Department of Biological Science and Technology</h3>
+                    <p data-i18n="edu_bs_inst" class="text-sm text-slate-500 dark:text-slate-400">National Chiao Tung University</p>
                 </div>
             </div>
         </section>
@@ -707,22 +708,15 @@
         const i18nData = {
             en: {
                 nav_about: "About",
-                nav_research: "Research",
+                nav_overview: "Overview",
+                nav_background: "Background",
                 nav_pub: "Publications",
-                nav_awards: "Awards",
-                nav_projects: "Projects",
-                nav_scicomm: "SciComm",
-                badge_role: "Researcher",
-                hero_subtitle: "Researcher (特定研究員) · Co-founder of JTBA",
-                uni_name: "Kyoto University",
-                dept_name: "Center for iPS Cell Research and Application (CiRA)",
-                org_name: "Co-founder, Japan-Taiwan Biotech Association (JTBA)",
+// ... existing code ... -->
                 tag_stem: "Stem Cells",
                 tag_regen: "Regenerative Medicine",
                 tag_bioinfo: "Bioinformatics",
-                sec_research_title: "Research Focus",
-                research_p1: "Serving as a Researcher (特定研究員) at the Center for iPS Cell Research and Application (CiRA), Kyoto University. My work focuses on the interdisciplinary integration of <strong>Stem Cell Biology</strong>, <strong>Regenerative Medicine</strong>, and <strong>Bioinformatics</strong>.",
-                research_p2: "By combining wet-lab cell culture techniques with dry-lab high-throughput sequencing data analysis, I investigate the molecular mechanisms governing cell fate determination and tissue regeneration, while also fostering cross-border biotech exchange as Co-founder of JTBA.",
+                sec_overview_title: "Overview",
+                overview_p1: "Currently serving as a Researcher (特定研究員) at the Center for iPS Cell Research and Application (CiRA), Kyoto University, focusing on <strong>Stem Cells</strong>, <strong>Regenerative Medicine</strong>, and <strong>Bioinformatics</strong>. As Co-founder of the Japan-Taiwan Biotech Association (JTBA), I am dedicated to fostering academic and industrial exchange in biotechnology between Taiwan and Japan.",
                 sec_edu_title: "Roles & Background",
                 edu_present: "Current",
                 edu_res_role: "Researcher (特定研究員)",
@@ -741,131 +735,95 @@
                 edu_bs_inst: "National Chiao Tung University",
                 sec_pub_title: "Selected Publications",
                 sec_pub_subtitle: "Peer-reviewed journal articles, preprints, and conference proceedings",
-                pub_more_btn: "Conference Proceedings, Preprints & Master's Thesis (2016–2021)",
-                sec_awards_title: "Honors & Awards",
-                sec_awards_subtitle: "Academic fellowships, honor societies, and international competition awards",
-                awards_more_btn: "iGEM World Championship & Entrepreneurship Competitions (2014–2015)",
-                sec_proj_title: "Featured Project & Resource Hub",
-                proj_badge: "Curated Knowledge Base",
-                proj_title: "Biotech Info Archipelago · 生技資訊群島",
-                proj_desc: "A curated portal organizing biotechnology industry trends, regenerative medicine insights, and resources for studying and working in Japan's biotech ecosystem.",
-                proj_cta: "Explore Archipelago",
-                sec_sci_title: "Science Communication & Media",
-                sec_sci_subtitle: "Featured articles, special columns, scientist interviews, and podcast appearances",
-                view_author_page: "Author Profile",
-                inv_more_btn: "Show 10 More Articles (2018–2021)",
-                read_article: "Read Article"
+                pub_more_btn: "Conference Proceedings, Preprints & Thesis (2016–2021)",
+                view_author_page: "View Author Page",
+                inv_more_btn: "Show remaining 9 articles (2018–2021)"
             },
             zh: {
                 nav_about: "關於我",
-                nav_research: "研究方向",
-                nav_pub: "學術著作",
+                nav_overview: "簡介",
+                nav_background: "學經歷",
+                nav_pub: "著作發表",
                 nav_awards: "榮譽獎項",
-                nav_projects: "特色專案",
+                nav_projects: "專案",
                 nav_scicomm: "科普寫作",
                 badge_role: "特定研究員",
-                hero_subtitle: "京都大學 CiRA 特定研究員 · 日本台灣生技協會 (JTBA) 共同創辦人",
-                uni_name: "京都大學 (Kyoto University)",
-                dept_name: "iPS 細胞研究所 (Center for iPS Cell Research and Application, CiRA)",
-                org_name: "日本台灣生技協會 (JTBA) 共同創辦人 (Co-founder)",
+                hero_subtitle: "特定研究員 (Researcher) · JTBA 共同創辦人",
+                uni_name: "日本京都大學 (Kyoto University)",
+                dept_name: "iPS 細胞研究所 (CiRA)",
+                org_name: "日本台灣生技協會 (JTBA) 共同創辦人",
                 tag_stem: "幹細胞生物學",
                 tag_regen: "再生醫學",
                 tag_bioinfo: "生物資訊學",
-                sec_research_title: "研究方向 (Research Focus)",
-                research_p1: "現任日本京都大學 iPS 細胞研究所（CiRA）特定研究員（Researcher），研究聚焦於<strong>幹細胞生物學（Stem Cells）</strong>、<strong>再生醫學（Regenerative Medicine）</strong>與<strong>生物資訊學（Bioinformatics）</strong>的跨領域整合。",
-                research_p2: "透過結合濕實驗（Wet-lab）細胞培養技術與乾實驗（Dry-lab）高通量定序數據分析，深入探索細胞命運決定與組織再生的分子調控機制；同時身為日本台灣生技協會（JTBA）共同創辦人，致力於促進台日生技學術與產業交流。",
+                sec_overview_title: "簡介 (Overview)",
+                overview_p1: "現任日本京都大學 iPS 細胞研究所（CiRA）特定研究員（Researcher），專注於<strong>幹細胞生物學（Stem Cells）</strong>、<strong>再生醫學（Regenerative Medicine）</strong>與<strong>生物資訊學（Bioinformatics）</strong>領域；同時身為日本台灣生技協會（JTBA）共同創辦人，致力於促進台日生技學術與產業交流。",
                 sec_edu_title: "現職與學經歷 (Roles & Background)",
                 edu_present: "現職 (Current)",
                 edu_res_role: "特定研究員 (Researcher)",
-                edu_res_inst: "京都大學 iPS 細胞研究所 (CiRA)",
-                edu_cofounder_tag: "社群與組織 (Co-founder)",
+                edu_res_inst: "日本京都大學 iPS 細胞研究所 (CiRA)",
+                edu_cofounder_tag: "社群創立與領導",
                 edu_cofounder_role: "共同創辦人 (Co-founder)",
                 edu_cofounder_inst: "日本台灣生技協會 (JTBA)",
-                edu_doc_tag: "博士課程 (Doctoral Program)",
+                edu_doc_tag: "博士課程",
                 edu_doc_role: "醫學専攻 博士課程 (Doctoral Program in Medicine)",
-                edu_doc_inst: "京都大學 (Kyoto University)",
-                edu_ms_tag: "碩士學歷 (Master's Degree)",
+                edu_doc_inst: "日本京都大學 (Kyoto University)",
+                edu_ms_tag: "碩士學位",
                 edu_ms_role: "分子醫學與生物工程研究所 碩士",
                 edu_ms_inst: "國立交通大學 (National Chiao Tung University)",
-                edu_bs_tag: "學士學歷 (Bachelor's Degree)",
+                edu_bs_tag: "學士學位",
                 edu_bs_role: "生物科技學系 學士",
                 edu_bs_inst: "國立交通大學 (National Chiao Tung University)",
                 sec_pub_title: "學術著作發表 (Publications)",
-                sec_pub_subtitle: "同儕審查期刊論文、預印本與國際研討會發表",
-                pub_more_btn: "研討會海報、預印本與碩士學位論文 (2016–2021)",
-                sec_awards_title: "榮譽獎項與獎學金 (Honors & Awards)",
-                sec_awards_subtitle: "學術榮譽學會、台日政府獎學金與國際生技競賽獲獎紀錄",
-                awards_more_btn: "iGEM 世界大賽金牌與生技創新創業競賽獲獎紀錄 (2014–2015)",
-                sec_proj_title: "特色專案與資訊導航",
-                proj_badge: "生技與日本資訊知識庫",
-                proj_title: "生技資訊群島 · Biotech Info Archipelago",
-                proj_desc: "系統化整理生物科技產業動態、再生醫學前沿新知，以及日本生技生態與留學/職涯資源的資訊導航站。",
-                proj_cta: "前往探索群島",
-                sec_sci_title: "科學傳播與媒體專訪 (Science Communication)",
-                sec_sci_subtitle: "生醫前沿研究報導、專題系列評析、科學家人物專訪與 Podcast 經驗分享",
+                sec_pub_subtitle: "同行評審期刊論文、預印本與研討會發表",
+                pub_more_btn: "展開研討會論文、預印本與碩士論文 (2016–2021)",
                 view_author_page: "前往作者主頁",
-                inv_more_btn: "展開其餘 10 篇專欄文章 (2018–2021)",
-                read_article: "閱讀全文"
+                inv_more_btn: "展開其餘 9 篇專欄文章 (2018–2021)"
             },
             ja: {
                 nav_about: "プロフィール",
-                nav_research: "研究内容",
+                nav_overview: "概要",
+                nav_background: "経歴",
                 nav_pub: "研究業績",
-                nav_awards: "受賞・奨学金",
+                nav_awards: "受賞歴",
                 nav_projects: "プロジェクト",
                 nav_scicomm: "科学発信",
                 badge_role: "特定研究員",
-                hero_subtitle: "京都大学 CiRA 特定研究員 · 日本台湾バイオ協会 (JTBA) 共同創設者",
+                hero_subtitle: "特定研究員 · 日本台湾バイオ協会 (JTBA) 共同創設者",
                 uni_name: "京都大学 (Kyoto University)",
-                dept_name: "iPS細胞研究所 (Center for iPS Cell Research and Application, CiRA)",
-                org_name: "日本台湾バイオ協会 (JTBA) 共同創設者 (Co-founder)",
+                dept_name: "iPS細胞研究所 (CiRA)",
+                org_name: "日本台湾バイオ協会 (JTBA) 共同創設者",
                 tag_stem: "幹細胞生物学",
                 tag_regen: "再生医療",
                 tag_bioinfo: "バイオインフォマティクス",
-                sec_research_title: "研究テーマ (Research Focus)",
-                research_p1: "京都大学iPS細胞研究所（CiRA）の特定研究員として、<strong>幹細胞生物学（Stem Cells）</strong>、<strong>再生医療（Regenerative Medicine）</strong>、および<strong>バイオインフォマティクス（Bioinformatics）</strong>の学際的融合をテーマに研究を行っています。",
-                research_p2: "ウェットラボでの細胞培養技術とドライラボでの次世代シーケンス（NGS）データ解析を組み合わせ、細胞の運命決定や組織再生を制御する分子メカニズムの解明を目指すとともに、JTBA共同創設者として日台バイオ分野の交流促進にも取り組んでいます。",
+                sec_overview_title: "概要 (Overview)",
+                overview_p1: "京都大学iPS細胞研究所（CiRA）の特定研究員として、<strong>幹細胞生物学（Stem Cells）</strong>、<strong>再生医療（Regenerative Medicine）</strong>、および<strong>バイオインフォマティクス（Bioinformatics）</strong>の分野に携わるとともに、日本台湾バイオ協会（JTBA）の共同創設者として日台間のバイオ学術・産業交流の促進に尽力しています。",
                 sec_edu_title: "現職・経歴 (Roles & Background)",
                 edu_present: "現職 (Current)",
                 edu_res_role: "特定研究員 (Researcher)",
                 edu_res_inst: "京都大学 iPS細胞研究所 (CiRA)",
-                edu_cofounder_tag: "コミュニティ (Co-founder)",
+                edu_cofounder_tag: "コミュニティ運営",
                 edu_cofounder_role: "共同創設者 (Co-founder)",
                 edu_cofounder_inst: "日本台湾バイオ協会 (JTBA)",
-                edu_doc_tag: "博士課程 (Doctoral Program)",
-                edu_doc_role: "医学専攻 博士課程 (Doctoral Program in Medicine)",
+                edu_doc_tag: "博士課程",
+                edu_doc_role: "医学専攻 博士課程",
                 edu_doc_inst: "京都大学 (Kyoto University)",
-                edu_ms_tag: "修士課程 (Master's Degree)",
+                edu_ms_tag: "修士課程",
                 edu_ms_role: "分子医学・生物工学研究所 修士",
                 edu_ms_inst: "国立交通大学 (National Chiao Tung University)",
-                edu_bs_tag: "学士課程 (Bachelor's Degree)",
+                edu_bs_tag: "学士課程",
                 edu_bs_role: "生物科技学科 学士",
                 edu_bs_inst: "国立交通大学 (National Chiao Tung University)",
-                sec_pub_title: "研究業績・論文リスト (Publications)",
-                sec_pub_subtitle: "査読付き学術論文、プレプリント、学会発表・修士論文",
+                sec_pub_title: "学術論文・発表 (Publications)",
+                sec_pub_subtitle: "査読付き学術論文、プレプリント、および学会発表",
                 pub_more_btn: "学会発表・プレプリント・修士論文を表示 (2016–2021)",
-                sec_awards_title: "受賞歴・奨学金 (Honors & Awards)",
-                sec_awards_subtitle: "学術名誉学会への選出、奨学金採択、および国際大会受賞実績",
-                awards_more_btn: "iGEM世界大会・バイオ起業コンテスト受賞歴を表示 (2014–2015)",
-                sec_proj_title: "プロジェクト・情報ポータル",
-                proj_badge: "バイオ・日本情報ナレッジベース",
-                proj_title: "生技資訊群島 · Biotech Info Archipelago",
-                proj_desc: "バイオテクノロジー業界の最新動向、再生医療の知見、および日本のバイオエコシステムや留学・キャリア情報を体系的にまとめたポータルサイトです。",
-                proj_cta: "サイトを見る",
-                sec_sci_title: "サイエンスコミュニケーション・メディア掲載",
-                sec_sci_subtitle: "先端バイオ研究の解説記事、特集シリーズ、研究者インタビュー、Podcast出演実績",
                 view_author_page: "著者ページへ",
-                inv_more_btn: "その他の記事 10 件を表示 (2018–2021)",
-                read_article: "記事を読む"
+                inv_more_btn: "残りの9記事を表示 (2018–2021)"
             }
         };
 
         // 切換語系函式
         function setLanguage(lang) {
-            const dict = i18nData[lang];
-            if (!dict) return;
-
-            // 更新所有帶有 data-i18n 屬性的元素
+            const dict = i18nData[lang] || i18nData.zh;
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (dict[key]) {
@@ -873,28 +831,43 @@
                 }
             });
 
-            // 更新 html lang 屬性
-            htmlElement.setAttribute('lang', lang === 'zh' ? 'zh-TW' : (lang === 'ja' ? 'ja' : 'en'));
-
-            // 更新按鈕啟用樣式
+            // 更新語言按鈕選中樣式
             document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.remove('bg-white', 'dark:bg-slate-950', 'text-teal-600', 'dark:text-teal-400', 'shadow-sm');
-                btn.classList.add('text-slate-500', 'dark:text-slate-400', 'hover:text-slate-800', 'dark:hover:text-slate-200');
+                btn.classList.remove('bg-white', 'dark:bg-slate-700', 'text-teal-600', 'dark:text-teal-400', 'shadow-sm');
+                btn.classList.add('text-slate-600', 'dark:text-slate-400');
             });
-
             const activeBtn = document.getElementById(`lang-${lang}`);
             if (activeBtn) {
-                activeBtn.classList.remove('text-slate-500', 'dark:text-slate-400', 'hover:text-slate-800', 'dark:hover:text-slate-200');
-                activeBtn.classList.add('bg-white', 'dark:bg-slate-950', 'text-teal-600', 'dark:text-teal-400', 'shadow-sm');
+                activeBtn.classList.add('bg-white', 'dark:bg-slate-700', 'text-teal-600', 'dark:text-teal-400', 'shadow-sm');
+                activeBtn.classList.remove('text-slate-600', 'dark:text-slate-400');
             }
 
-            // 儲存使用者偏好語系
             try {
                 localStorage.setItem('preferred-lang', lang);
             } catch (e) {}
         }
 
-        // 初始化語系（預設繁體中文，若有儲存紀錄則載入）
+        // 展開/收合更多研討會發表
+        function toggleMorePubs() {
+            const list = document.getElementById('more-pubs-list');
+            const icon = document.getElementById('toggle-pubs-icon');
+            if (list && icon) {
+                list.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            }
+        }
+
+        // 展開/收合更多 The Investigator 專欄文章
+        function toggleMoreInvArticles() {
+            const list = document.getElementById('more-inv-list');
+            const icon = document.getElementById('toggle-inv-icon');
+            if (list && icon) {
+                list.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            }
+        }
+
+        // 初始化語系（預設繁體中文）
         let initialLang = 'zh';
         try {
             const savedLang = localStorage.getItem('preferred-lang');
@@ -903,30 +876,6 @@
             }
         } catch (e) {}
         setLanguage(initialLang);
-
-        // 展開/收合更多發表著作
-        function toggleMorePubs() {
-            const list = document.getElementById('more-pubs-list');
-            const icon = document.getElementById('toggle-pubs-icon');
-            list.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        }
-
-        // 展開/收合更多榮譽獎項
-        function toggleMoreAwards() {
-            const list = document.getElementById('more-awards-list');
-            const icon = document.getElementById('toggle-awards-icon');
-            list.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        }
-
-        // 展開/收合更多 The Investigator Taiwan 文章
-        function toggleMoreInvArticles() {
-            const list = document.getElementById('more-inv-list');
-            const icon = document.getElementById('toggle-inv-icon');
-            list.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        }
     </script>
 </body>
 </html>
