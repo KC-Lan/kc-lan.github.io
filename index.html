@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW" class="dark">
+<html lang="zh-TW" class="dark scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -39,12 +39,7 @@
 
     <!-- 頂部導覽列 -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200 dark:border-slate-800">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="font-bold text-lg tracking-tight text-slate-900 dark:text-white flex items-center gap-2 shrink-0">
-                <span class="w-2.5 h-2.5 rounded-full bg-teal-500 animate-pulse"></span>
-                KC-Lan
-            </a>
-            
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-end">
             <div class="flex items-center gap-3 sm:gap-5 text-sm font-medium">
                 <a href="#about" data-i18n="nav_about" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">About</a>
                 <a href="#research" data-i18n="nav_research" class="hidden sm:inline hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Research</a>
@@ -72,7 +67,7 @@
     <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 space-y-14">
 
         <!-- 個人簡介 Hero Section -->
-        <section id="about" class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 dark:border-slate-800">
+        <section id="about" class="scroll-mt-24 bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 dark:border-slate-800">
             <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
                 <!-- 頭像區塊 -->
                 <div class="relative shrink-0">
@@ -162,7 +157,7 @@
         </section>
 
         <!-- 研究方向與學術背景 -->
-        <section id="research" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <section id="research" class="scroll-mt-24 grid grid-cols-1 md:grid-cols-3 gap-6">
             <!-- 左側：研究核心簡介 (佔 2 欄) -->
             <div class="md:col-span-2 bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
                 <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
@@ -213,7 +208,7 @@
         </section>
 
         <!-- 學術著作列表 Publications Section -->
-        <section id="publications" class="space-y-6">
+        <section id="publications" class="scroll-mt-24 space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                     <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
@@ -415,7 +410,7 @@
         </section>
 
         <!-- 榮譽獎項與獎學金 Honors & Awards Section -->
-        <section id="awards" class="space-y-6">
+        <section id="awards" class="scroll-mt-24 space-y-6">
             <div>
                 <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
                     <i class="fas fa-award text-teal-500"></i>
@@ -570,7 +565,7 @@
         </section>
 
         <!-- 特色專案：生技資訊群島 Biotech Info Archipelago -->
-        <section id="projects" class="space-y-4">
+        <section id="projects" class="scroll-mt-24 space-y-4">
             <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fas fa-compass text-teal-500"></i>
                 <span data-i18n="sec_proj_title">Featured Project & Resource Hub</span>
@@ -600,7 +595,7 @@
         </section>
 
         <!-- 科普寫作與媒體專訪區塊 Science Communication -->
-        <section id="scicomm" class="space-y-6">
+        <section id="scicomm" class="scroll-mt-24 space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
                 <div>
                     <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
@@ -757,23 +752,26 @@
 
     <!-- 頁尾 Footer -->
     <footer class="border-t border-slate-200 dark:border-slate-800 mt-16 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
-        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="max-w-5xl mx-auto px-4 flex items-center justify-center">
             <p>© <span id="year"></span> Kuan-Chun Lan (KC-Lan). All rights reserved.</p>
-            <p class="text-xs">Kyoto University · Center for iPS Cell Research and Application (CiRA)</p>
         </div>
     </footer>
 
+    <!-- 回到最上方浮動按鈕 -->
+    <button id="back-to-top" aria-label="回到最上方" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-teal-600 hover:bg-teal-500 text-white shadow-lg shadow-teal-600/20 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-teal-400">
+        <i class="fas fa-arrow-up text-sm"></i>
+    </button>
+
     <!-- 互動腳本：主題切換、三語系切換與年份自動更新 -->
     <script>
-        // 自動更新版權年份
-        document.getElementById('year').textContent = new Date().getFullYear();
-
-        // 深淺色模式切換邏輯
+        // 取得 html 根元素與主題切換元件
+        const htmlElement = document.documentElement;
         const themeToggleBtn = document.getElementById('theme-toggle');
         const themeIcon = document.getElementById('theme-icon');
-        const htmlElement = document.documentElement;
 
-        function updateIcon() {
+        // 更新主題圖示函式
+        function updateThemeIcon() {
             if (htmlElement.classList.contains('dark')) {
                 themeIcon.classList.remove('fa-moon');
                 themeIcon.classList.add('fa-sun');
@@ -782,11 +780,42 @@
                 themeIcon.classList.add('fa-moon');
             }
         }
-        updateIcon();
 
-        themeToggleBtn.addEventListener('click', () => {
-            htmlElement.classList.toggle('dark');
-            updateIcon();
+        // 初始化主題（讀取使用者先前儲存的偏好設定）
+        try {
+            const savedTheme = localStorage.getItem('preferred-theme');
+            if (savedTheme === 'light') {
+                htmlElement.classList.remove('dark');
+            } else if (savedTheme === 'dark') {
+                htmlElement.classList.add('dark');
+            }
+        } catch (e) {}
+        updateThemeIcon();
+
+        // 綁定深淺色主題切換點擊事件
+        if (themeToggleBtn) {
+            themeToggleBtn.addEventListener('click', () => {
+                htmlElement.classList.toggle('dark');
+                updateThemeIcon();
+                try {
+                    localStorage.setItem('preferred-theme', htmlElement.classList.contains('dark') ? 'dark' : 'light');
+                } catch (e) {}
+            });
+        }
+
+        // 自動更新版權年份
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // 回到最上方按鈕顯示/隱藏監聽
+        const backToTopBtn = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+                backToTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+                backToTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+            }
         });
 
         // 中 / 英 / 日 三語系字典資料
