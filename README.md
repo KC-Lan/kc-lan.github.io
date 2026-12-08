@@ -1,1 +1,1 @@
-<a href="https://kc-lan.github.io/" target="_blank" rel="noopener noreferrer">前往網站</a>
+[前往網站](https://kc-lan.github.io/)
